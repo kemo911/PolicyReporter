@@ -30,7 +30,25 @@ Requires **Python 3.10+**.
 # Clone the repo
 git clone <repo-url>
 cd fsm-generator
+```
 
+### Create a virtual environment
+
+**macOS / Linux:**
+```bash
+python3 -m venv venv
+source venv/bin/activate
+```
+
+**Windows:**
+```powershell
+python -m venv venv
+.\venv\Scripts\Activate
+```
+
+### Install and run
+
+```bash
 # Install dev dependencies
 pip install -e ".[dev]"
 
